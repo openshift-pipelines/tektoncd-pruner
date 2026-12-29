@@ -627,13 +627,13 @@ arches:
     name: pam
     evr: 1.6.1-11.el10
     sourcerpm: pam-1.6.1-11.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/s/shadow-utils-4.15.0-13.el10.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/s/shadow-utils-4.15.0-13.el10_3.1.aarch64.rpm
     repoid: ubi-10-for-aarch64-baseos-rpms
-    size: 1417152
-    checksum: sha256:7e537bddd8e2baea23d876ef8d865e6696358d9484806f8f7764bad1e0c2b934
+    size: 1417228
+    checksum: sha256:587b6c4f066e2e62b6b7acd8f60aaed6c766edae09d7779e56686d4646ce5648
     name: shadow-utils
-    evr: 2:4.15.0-13.el10
-    sourcerpm: shadow-utils-4.15.0-13.el10.src.rpm
+    evr: 2:4.15.0-13.el10_3.1
+    sourcerpm: shadow-utils-4.15.0-13.el10_3.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/u/util-linux-2.40.2-24.el10_3.24.aarch64.rpm
     repoid: ubi-10-for-aarch64-baseos-rpms
     size: 1310361
@@ -1282,13 +1282,13 @@ arches:
     name: pam
     evr: 1.6.1-11.el10
     sourcerpm: pam-1.6.1-11.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/os/Packages/s/shadow-utils-4.15.0-13.el10.ppc64le.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/os/Packages/s/shadow-utils-4.15.0-13.el10_3.1.ppc64le.rpm
     repoid: ubi-10-for-ppc64le-baseos-rpms
-    size: 1439041
-    checksum: sha256:a49c21ba89b915cf81083b7b4d181309a38c2005a09b3729039755c35ca93cda
+    size: 1436015
+    checksum: sha256:943dc028df3efb60e06e27d55636e561babe4d433e44b60a0634f14c0a536673
     name: shadow-utils
-    evr: 2:4.15.0-13.el10
-    sourcerpm: shadow-utils-4.15.0-13.el10.src.rpm
+    evr: 2:4.15.0-13.el10_3.1
+    sourcerpm: shadow-utils-4.15.0-13.el10_3.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/os/Packages/u/util-linux-2.40.2-24.el10_3.24.ppc64le.rpm
     repoid: ubi-10-for-ppc64le-baseos-rpms
     size: 1369841
@@ -1930,13 +1930,13 @@ arches:
     name: pam
     evr: 1.6.1-11.el10
     sourcerpm: pam-1.6.1-11.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/s/shadow-utils-4.15.0-13.el10.s390x.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/s/shadow-utils-4.15.0-13.el10_3.1.s390x.rpm
     repoid: ubi-10-for-s390x-baseos-rpms
-    size: 1427859
-    checksum: sha256:78686025081aec8aa5233af3808e72de819c0942d2817f6ea046e8f2b2151b74
+    size: 1427492
+    checksum: sha256:45fd6d4645f94c1bff4609dea226b34b193546eaf55b99aac7fe6803844935a8
     name: shadow-utils
-    evr: 2:4.15.0-13.el10
-    sourcerpm: shadow-utils-4.15.0-13.el10.src.rpm
+    evr: 2:4.15.0-13.el10_3.1
+    sourcerpm: shadow-utils-4.15.0-13.el10_3.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/u/util-linux-2.40.2-24.el10_3.24.s390x.rpm
     repoid: ubi-10-for-s390x-baseos-rpms
     size: 1305266
@@ -2578,13 +2578,13 @@ arches:
     name: pam
     evr: 1.6.1-11.el10
     sourcerpm: pam-1.6.1-11.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/s/shadow-utils-4.15.0-13.el10.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/s/shadow-utils-4.15.0-13.el10_3.1.x86_64.rpm
     repoid: ubi-10-for-x86_64-baseos-rpms
-    size: 1413886
-    checksum: sha256:a3e7f56647fae40a6a5030d6a368148906ed60511754dbebe9427c4bb4f587ee
+    size: 1418374
+    checksum: sha256:cb16c8e32b97e7d4fb8903267b5857de671dad89aead8e1027702cc3b681c01b
     name: shadow-utils
-    evr: 2:4.15.0-13.el10
-    sourcerpm: shadow-utils-4.15.0-13.el10.src.rpm
+    evr: 2:4.15.0-13.el10_3.1
+    sourcerpm: shadow-utils-4.15.0-13.el10_3.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/u/util-linux-2.40.2-24.el10_3.24.x86_64.rpm
     repoid: ubi-10-for-x86_64-baseos-rpms
     size: 1327285
