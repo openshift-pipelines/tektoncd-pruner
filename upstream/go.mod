@@ -12,10 +12,10 @@ require (
 	go.opentelemetry.io/otel v1.48.0
 	go.opentelemetry.io/otel/metric v1.48.0
 	go.uber.org/zap v1.28.0
-	k8s.io/api v0.35.11
-	k8s.io/apimachinery v0.37.3
-	k8s.io/client-go v0.35.11
-	k8s.io/code-generator v0.35.11
+	k8s.io/api v0.35.12
+	k8s.io/apimachinery v0.37.4
+	k8s.io/client-go v0.35.12
+	k8s.io/code-generator v0.35.12
 	k8s.io/kube-openapi v0.0.0-20260821135717-be32def86098
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 	knative.dev/pkg v0.0.0-20260918182429-5dc1978f0042
@@ -62,7 +62,7 @@ require (
 	github.com/hashicorp/golang-lru v1.0.2 // indirect
 	github.com/json-iterator/go v1.1.12 // indirect
 	github.com/kelseyhightower/envconfig v1.4.0 // indirect
-	github.com/klauspost/compress v1.19.2 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/modern-go/concurrent v0.0.0-20180306012644-bacd9c7ef1dd // indirect
 	github.com/modern-go/reflect2 v1.0.3-0.20250322232337-35a7c28c31ee // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
